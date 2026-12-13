@@ -75,6 +75,9 @@ main {
 .uipath { background: #ff6b6b22; color: #ff7777; }
 .n8n { background: #ff9f4322; color: #ffad5c; }
 .bp { background: #3d8bfd22; color: #72aaff; }
+.excel { background: #22c55e22; color: #4ade80; }
+.zapier { background: #ff4f0022; color: #ff7142; }
+.power-automate { background: #0ea5e922; color: #38bdf8; }
 .card h3 { font-size: 16px; margin: 0 0 5px; }
 .card p { font-size: 11px; color: var(--muted); line-height: 1.5; margin: 0; }
 .disabled-card { opacity: .45; cursor: not-allowed; position: relative; }
